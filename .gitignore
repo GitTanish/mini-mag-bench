@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Raw benchmark data & run artifacts
+data/locomo10.json
+runs.sqlite
+qdrant_storage/
+outputs/*
+!outputs/.gitkeep
