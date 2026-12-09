@@ -40,7 +40,7 @@ MAX_CONTEXT_TOKENS = 1000
 CONVERSATION_LIMIT = 2
 
 # Initial smoke slice per conversation; None = all QA pairs.
-QA_LIMIT = None
+QA_LIMIT = 10
 
 # Actual locomo10.json category ID mapping (differs from paper prose order).
 LOCOMO_CATEGORIES = {

@@ -1,6 +1,7 @@
-openai>=1.40.0  # OpenAI-compatible client used to call NVIDIA NIM
+openai>=1.40.0  # OpenAI-compatible client (NIM / Sarvam / Groq)
 tiktoken>=0.7.0
 qdrant-client>=1.11.0
+fastembed>=0.3.6
 networkx>=3.3
 scipy>=1.13.0
 matplotlib>=3.9.0

@@ -221,4 +221,6 @@ def run_benchmark(systems: list[MemorySystem]) -> None:
 
 
 if __name__ == "__main__":
-    run_benchmark([BlindSystem(), OracleSystem()])
+    from systems import NaiveRAG
+
+    run_benchmark([BlindSystem(), NaiveRAG(), OracleSystem()])
